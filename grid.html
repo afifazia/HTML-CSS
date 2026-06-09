@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Grid Practice </title>
+</head>
+<body>
+
+    <!-- Grid has rigid layout while flexbox has flexible layout -->
+     
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; height: 400px; column-gap: 10px;
+    row-gap: 10px; margin-bottom: 40px;
+    ">
+        <div style="background-color: lightslategray; border-radius: 8px; text-align: center;"> 
+        Div 1 </div>
+        <div style="background-color: lightpink; border-radius: 8px; text-align: center;"> Div 2 </div>
+        <div style="background-color: rgb(75, 119, 119); border-radius: 8px; text-align: center;"> Div 3 </div>
+
+        <div style="background-color: rgb(75, 119, 119); border-radius: 8px; text-align: center;"> Div 1 </div>
+        <div style="background-color: lightslategray; border-radius: 8px; text-align: center;"> Div 2 </div>
+        <div style="background-color: lightpink; border-radius: 8px; text-align: center;"> Div 3 </div>
+    </div>
+    
+
+    <div style="display: grid; grid-template-columns: 200px 75px; height: 200px; column-gap: 10px; margin-bottom: 40px;">
+        <div style="background-color: rgb(22, 22, 22); color: white; border-radius: 8px; text-align: center;"> 200px </div>
+        <div style="background-color: rgb(22, 22, 22); color: white; border-radius: 8px; text-align: center;"> 75px </div>
+    </div>
+
+
+    <div style="display: grid; grid-template-columns: 50px 1fr 75px; height: 100px; column-gap: 10px; margin-bottom: 40px;">
+        <div style="background-color: lightslategray; border-radius: 8px; text-align: center;"> 
+        Column 1 </div>
+        <div style="background-color: rgb(60, 54, 71); border-radius: 8px; text-align: center;"> 
+        Column 2 </div>
+        <div style="background-color: rgb(121, 119, 153); border-radius: 8px; text-align: center;"> 
+        Column 3 </div>
+    </div>
+
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; column-gap: 20px; row-gap: 10px;
+    height: 200px;">
+        <div style="background-color: lightslategray; border-radius: 8px; text-align: center;">
+            Column 1
+        </div>
+        <div style="background-color: rgb(87, 73, 112); border-radius: 8px; text-align: center;">
+            Column 2
+        </div>
+        <div style="background-color: lightslategray; border-radius: 8px; text-align: center;">
+            Column 3
+        </div>
+        <div style="background-color: rgb(87, 73, 112); border-radius: 8px; text-align: center;">
+            Column 4
+        </div>
+
+        <div style="background-color: lightslategray; border-radius: 8px; text-align: center;">
+            Column 5
+        </div>
+        <div style="background-color: rgb(87, 73, 112); border-radius: 8px; text-align: center;">
+            Column 6
+        </div>
+        <div style="background-color: lightslategray; border-radius: 8px; text-align: center;">
+            Column 7
+        </div>
+        <div style="background-color: rgb(87, 73, 112); border-radius: 8px; text-align: center;">
+            Column 8
+        </div>
+    </div>
+
+</body>
+</html>

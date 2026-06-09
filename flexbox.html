@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <style>
+
+        .header {
+            display: flex;
+            flex-direction: row;
+            background-color: rgb(81, 51, 109);
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            height: 60px;
+        }
+
+        .search-bar {
+            width: 100%;
+            padding-left: 10px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            font-size: 16px;
+            border-radius: 20px;
+            border-style: solid;
+            border-width: 1px;
+        } 
+        .middle-section {
+            flex: 1;
+            max-width: 400px;
+            padding: 40px ;
+        }
+        .home-text {
+            color: white;
+            font-size: 18px;
+            font-weight: bolder;
+            padding: 16px;
+            margin: 0;
+        }
+
+        .right-side {
+            margin-right: 16px;
+            padding: 16px;
+        }
+        .download-button {
+            background-color: rgb(81, 51, 109);
+            color: white;
+            font-size: 18px;
+            font-weight: bolder;
+            border-radius: 4px;
+            border-style: solid;
+            border-width: 1px;
+            border-color: white;
+            padding: 10px 10px;
+            cursor: pointer;
+        }
+
+
+    </style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Flexbox Practice </title>
+</head>
+<body>
+
+    <div class="header">
+        <p class="home-text"> Home </p>
+        <div class="middle-section"> <input type="text" placeholder="Search" class="search-bar"> </div>
+        <div class="right-side"> <button class="download-button"> Download </button> </div>
+    </div>
+    
+
+    <div style="display: flex; flex-direction: row; border: 1px solid grey; height: 200px; 
+    margin-bottom: 20px;
+    ">
+        <div style="background-color: lightblue; width: 200px;"> Div 1 </div>
+        <div style="background-color: lightcoral; width: 200px;"> Div 2 </div>
+        <div style="background-color: lightblue; width: 200px;"> Div 3 </div>
+    </div>
+
+
+    <div style="display: flex; flex-direction: row; border: 1px solid grey; height: 200px;
+    justify-content: center; margin-bottom: 20px;
+    ">
+        <div style="background-color: lightblue; width: 200px;"> Div 1 </div>
+        <div style="background-color: lightcoral; width: 200px;"> Div 2 </div>
+        <div style="background-color: lightblue; width: 200px;"> Div 3 </div>
+    </div>
+
+
+    <div style="display: flex; flex-direction: row; border: 1px solid grey; height: 200px;
+    justify-content: right; margin-bottom: 20px;
+    ">
+        <div style="background-color: lightblue; width: 200px;"> Div 1 </div>
+        <div style="background-color: lightcoral; width: 200px;"> Div 2 </div>
+        <div style="background-color: lightblue; width: 200px;"> Div 3 </div>
+    </div>
+
+
+    <div style="display: flex; flex-direction: row; border: 1px solid grey; height: 200px;
+    justify-content: space-between; margin-bottom: 20px;
+    ">
+        <div style="background-color: lightblue; width: 200px;"> Div 1 </div>
+        <div style="background-color: lightcoral; width: 200px;"> Div 2 </div>
+        <div style="background-color: lightblue; width: 200px;"> Div 3 </div>
+        <div style="background-color: lightcoral; width: 200px;"> Div 4 </div>
+    </div>
+
+
+    <div style="display: flex; flex-direction: row; height: 100px; margin-bottom: 20px;">
+        <div style="background-color: rgb(86, 69, 102); width: 200px;"> 200px </div>
+        <div style="background-color: rgb(64, 56, 71); width: 75px;"> 75px </div>
+    </div>
+
+
+    <div style="display: flex; flex-direction: row; border: 1px solid grey; height: 50px;
+    align-items: center; justify-content: space-between; margin-bottom: 20px;
+    ">
+        <div style="background-color: lightblue;"> Div 1 </div>
+        <div style="background-color: lightcoral;"> Div 2 </div>
+    </div>
+</body>
+</html>

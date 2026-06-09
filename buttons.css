@@ -1,0 +1,165 @@
+.subscribe-button {
+        background-color: rgb(201, 0, 0);
+        color: white;
+        border: none;
+        padding-right: 16px;
+        padding-left: 16px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        border-radius: 2px;
+        cursor: pointer;
+        margin-right: 8px;
+        transition: opacity 0.15s;
+        vertical-align: top;
+    }
+    .subscribe-button:hover {
+        opacity: 0.7;
+    }
+    .subscribe-button:active {
+        opacity: 0.5;
+    }
+
+    .join-button {
+        background-color: white;
+        color: rgb(6, 95, 212);
+        border-radius: 2px;
+        border-color: rgb(6, 95, 212);
+        border-style: solid;
+        border-width: 1px;
+        padding-right: 16px;
+        padding-left: 16px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        cursor: pointer;
+        margin-right: 8px;
+        transition: background-color 0.20s, color 0.20s;
+        vertical-align: top;
+    }
+    .join-button:hover {
+        background-color: rgb(6, 95, 212);
+        color: white;
+    }
+    .join-button:active {
+        opacity: 0.7;
+    }
+
+    .tweet-button {
+        background-color: rgb(29, 155, 240);
+        color: white;
+        font-weight: bolder;
+        border: none;
+        padding-right: 16px;
+        padding-left: 16px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        border-radius: 18px;
+        font-size: 15px;
+        cursor: pointer;
+        transition: box-shadow 0.15s;
+        vertical-align: top;
+    }
+    .tweet-button:hover {
+        box-shadow: 0px 2px 6px darkgrey;
+    }
+    .tweet-button:active {
+        opacity: 0.2;
+    }
+
+    .request-now {
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 2px;
+        padding-right: 16px;
+        padding-left: 16px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        margin-right: 10px;
+        cursor: pointer;
+        transition: 0.15s;
+        vertical-align: top;
+    }
+    .request-now:hover {
+        opacity: 0.7;
+    }
+
+    .bootstrap {
+        background-color: rgb(121, 82, 179);
+        color: white;
+        font-weight: bold;
+        font-size: 15px;
+        border: none;
+        border-radius: 2px;
+        padding-right: 16px;
+        padding-left: 16px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        margin-right: 8px;
+        cursor: pointer;
+        transition: 0.15s;
+        vertical-align: top;
+    }
+    .bootstrap:hover {
+        opacity: 0.7;
+    }
+    .download {
+        background-color: white;
+        color: rgb(108, 117, 125);
+        border-radius: 2px;
+        border: rgb(108, 117, 125);
+        border-style: solid;
+        border-width: 1px;
+        font-weight: bold;
+        font-size: 15px;
+        padding-right: 16px;
+        padding-left: 16px;
+        padding-top: 9px;
+        padding-bottom: 10px;
+        cursor: pointer;
+        transition: 0.15s;
+        vertical-align: top;
+    }
+    .download:hover {
+        background-color: rgb(108, 117, 125);
+        color: white;
+    }
+
+    .stretch {
+        background-color: black;
+        color: ghostwhite;
+        font-weight: bold;
+        border-radius: 2px;
+        border: none;
+        padding-right: 16px;
+        padding-left: 16px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        margin-right: 20px;
+        cursor: pointer;
+        transition: 0.35s;
+    }
+    .stretch:hover {
+        opacity: 0.7;
+        padding-right: 30px;
+        padding-left: 30px;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .threeDclick {
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 2px;
+        padding-right: 16px;
+        padding-left: 16px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    .threeDclick:hover {
+        box-shadow: 2px 4px 3px rgba(0, 0, 0, 0.2);
+    }
+    .threeDclick:active {
+        transform: translate(0px, 3px);
+        box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.2);
+    }
